@@ -33,9 +33,9 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Jenna Randall CV",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Bachelor of Science, Data Science September 2024 - July 2027 Brigham Young University - Idaho Rexburg, Idaho • GPA: 4.0 • Minor: Business Analytics • Data Science Society • “The 800 Club”- Capsim • BYU-Idaho Merit Scholarship"
   },
   {
     "objectID": "resume.html#currently",
@@ -47,9 +47,9 @@
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
+    "title": "Jenna Randall CV",
     "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "text": "Bachelor of Science, Data Science September 2024 - July 2027 Brigham Young University - Idaho Rexburg, Idaho • GPA: 4.0 • Minor: Business Analytics • Data Science Society • “The 800 Club”- Capsim • BYU-Idaho Merit Scholarship"
   },
   {
     "objectID": "resume.html#awards",
@@ -363,5 +363,19 @@
       "Story Telling",
       "Project 3"
     ]
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Jenna Randall CV",
+    "section": "SKILLS",
+    "text": "SKILLS\nProgramming & Data Analysis: SQL, R, Python, Pandas, NumPy Machine Learning: Scikit-learn, XGBoost, TensorFlow, Decision Trees, Random Forest, KNN, CNNs, RNNs Data Visualization: ggplot2, Lets-Plot, Seaborn Data Engineering & Databases: Microsoft SQL Server (MSSQL), ELT Pipelines, dbt, Airflow, Snowflake, Docker, Database Security, Performance Optimization, Backup & Recovery, Automation"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Jenna Randall CV",
+    "section": "PROJECTS",
+    "text": "PROJECTS\nBYU Idaho Music Property Office September 2025 – December 2025 Data Science Society Rexburg, Idaho • Collaborated with a cross-functional team to design and implement a platform integrating data from 40+ Excel sheets, improving accessibility and workflow efficiency. • Interpreted and inserted data using SQL while identifying and correcting database errors. 2nd Place – Melaleuca Product Innovation Case Competition October 2025 Melaleuca, Inc. Rexburg, Idaho • Worked on a cross-functional team of four to propose a new product/service category based on consumer research, portfolio fit, financial viability, and supply chain considerations. • Built a no-code app prototype showcasing core functionality and user experience. • Supported final executive pitch and met with Melaleuca leadership."
   }
 ]

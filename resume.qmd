@@ -1,89 +1,37 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Jenna Randall CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+## EDUCATION
+Bachelor of Science, Data Science	September 2024 - July 2027
+Brigham Young University - Idaho	Rexburg, Idaho
+•	GPA: 4.0
+•	Minor: Business Analytics
+•	Data Science Society
+•	"The 800 Club"- Capsim
+•	BYU-Idaho Merit Scholarship
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
+## SKILLS
+Programming & Data Analysis: 
+SQL, R, Python, Pandas, NumPy
+Machine Learning: 
+Scikit-learn, XGBoost, TensorFlow, Decision Trees, Random Forest, KNN, CNNs, RNNs
+Data Visualization: 
+ggplot2, Lets-Plot, Seaborn
+Data Engineering & Databases: 
+Microsoft SQL Server (MSSQL), ELT Pipelines, dbt, Airflow, Snowflake, Docker, Database Security, Performance Optimization, Backup & Recovery, Automation
 
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
-
-## Education
-
-`1654-1660`
-__The King's School, Grantham.__
-
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
-
-
-
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
+## PROJECTS
+BYU Idaho Music Property Office	September 2025 – December 2025 
+Data Science Society	Rexburg, Idaho
+•	Collaborated with a cross-functional team to design and implement a platform integrating data from 40+ Excel sheets, improving accessibility and workflow efficiency.
+•	Interpreted and inserted data using SQL while identifying and correcting database errors.
+2nd Place – Melaleuca Product Innovation Case Competition	October 2025
+Melaleuca, Inc.                                                                                                                      Rexburg, Idaho
+•	Worked on a cross-functional team of four to propose a new product/service category based on consumer research, portfolio fit, financial viability, and supply chain considerations.
+•	Built a no-code app prototype showcasing core functionality and user experience.
+•	Supported final executive pitch and met with Melaleuca leadership.
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
